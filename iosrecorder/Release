@@ -1,18 +1,18 @@
 Origin: IOSRecorder
 Label: IOSRecorder
 Suite: stable
-Version: 0.4.6
+Version: 0.4.7
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: IOSRecorder Sileo repository
-Date: Wed, 30 Dec 2026 05:29:07 +0000
+Date: Wed, 30 Dec 2026 08:50:31 +0000
 MD5Sum:
- 06cbdbf69a06f1d31833a1cd0c039235 596 Packages
- bc7c1a9ae6b2425f2d172845cd08c05f 433 Packages.gz
+ 8cd0bdea083b7c4d4de0cee56f1fcc52 1193 Packages
+ ba8ad0fe19ca00342159d4d77ca78c2d 552 Packages.gz
 SHA1:
- 949e12d84dd0e1a2b3d24f4ecfb527cbe19d7d95 596 Packages
- c16b2a9223125be45ee60ad342f1389f42e78be9 433 Packages.gz
+ 1d4be6b5aa409748277f3395b4ca4ae0da32712d 1193 Packages
+ 49997c1b9e23a157234d4f4736219491d9d5531a 552 Packages.gz
 SHA256:
- 22ce54182b8a4bf4f220f169e25744a614aa5004d99c0cbcc853c5e0eecfdc14 596 Packages
- 3f1cf7b2395ebe2182b4b6588683b1188d93f3406242c7a4b73566dfc1b9441a 433 Packages.gz
+ 05d501333a0f8bc901fa36b90316ec7f50bdd351df3a09b043c1b79fbee3f928 1193 Packages
+ 098dc74b47de27bf8de2a1d75806ef58adf64f55ab12de3404775af217cd72b1 552 Packages.gz

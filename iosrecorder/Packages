@@ -13,3 +13,19 @@ MD5sum: 9445f605c4f894548f3c6cd53d9fa750
 SHA1: 46db5704b60cec85d23538fa164783669bb0c62a
 SHA256: 2e427db766b1c4477aeb2c19424477412702eb47e57de36e94407fc1185c8a98
 Description: Operation recorder tweak for rootless jailbroken iOS (phase 4: touch capture, guardrails (idle/sleep/control lease), control channel, log rotation).
+
+Package: com.hexy.iosrecorder
+Name: IOSRecorder
+Version: 0.4.7
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate, firmware (>= 15.0)
+Section: Tweaks
+Maintainer: HexYao6
+Author: HexYao6
+Installed-Size: 164
+Filename: debs/IOSRecorder_0.4.7_iphoneos-arm64.deb
+Size: 33722
+MD5sum: b5c256de438cfed1848c826a05c08f2e
+SHA1: c7eb7b598f22767808d6e9ae00dc3835538594e4
+SHA256: 3e7caecde6fcfc7f0bdf10a979d73c355d54f079694c9976c0c8dd22322cea4a
+Description: Operation recorder tweak for rootless jailbroken iOS (phase 4: touch capture, guardrails (idle/sleep/control lease), control channel, log rotation).
